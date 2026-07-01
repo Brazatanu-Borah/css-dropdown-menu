@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+    <title>CSS Dropdown Navigation Menu</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+
+
+    <!-------------------- DIV BOX VERSION --------------------->
+    <h2 class="div-version">Using div tags</h2>
+
+    <nav>
+      <!-- 
+        - nav-button will be a actual box(div) with <a> tag inside it ; not the a tag themseleces
+          >> not a a tag that was styled like a box!!
+
+        - dropdown menu will be turned off by default
+        - only when wen hover over the button, the driopdown mneu will appear
+      -->
+
+      <!-- Main menu links -->
+      <div class="nav-button">
+        <a href="#">Home</a>
+      </div>
+
+      <!-- this main menu button will have the dropdown menu -->
+      <div class="nav-button">
+        <a href="#">Products <span class="arrow-down">&#8964;</span></a>
+
+        <!--Dropdown menu -->
+        <div class="dropdown-box">
+
+          <div class="nav-button">
+            <a href="#">Bags</a>
+          </div>
+          <div class="nav-button">
+            <a href="#">Wallet</a>
+          </div>
+          <div class="nav-button">
+            <a href="#">Shoes</a>
+          </div>
+
+        </div> <!-- .end // Dropdown menu -->
+
+      </div>
+
+      <div class="nav-button">
+        <a href="#">Contact</a>
+      </div> <!-- .end // Main menu links -->
+
+    </nav>
+
+
+
+
+    <!---------------- UL LI VERSION --------------------------->
+    <h2 class="ul-version">Using ul and li tags</h2>
+
+    <nav>
+
+      <!-- Main menu -->
+      <ul>
+        <li class="nav-button">
+          <a href="#">Home</a>
+        </li>
+
+        <!-- this main menu button will have the dropdown menu -->
+        <li class="nav-button">
+          <a href="#">Products <span class="arrow-down">&#8964;</span></a>
+
+          <!--Dropdown menu -->
+          <ul class="dropdown-box">
+            <li class="nav-button">
+              <a href="#">Bags</a>
+            </li>
+            <li class="nav-button">
+              <a href="#">Wallet</a>
+            </li>
+            <li class="nav-button">
+              <a href="#">Shoes</a>
+            </li>
+          </ul> <!-- .end // Dropdown menu -->
+
+        </li>
+
+        <div class="nav-button">
+          <a href="#">Contact</a>
+        </div> 
+
+      </ul> <!-- .end // Main menu links -->
+
+    </nav>
+
+
+
+  </body>
+
+</html>

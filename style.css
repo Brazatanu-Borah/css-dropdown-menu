@@ -1,0 +1,88 @@
+body {
+        background-color: lightblue;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+
+
+      /* --------------------------------------------------------- */
+      /* MAIN MENU BUTTONS 
+        - (divs wrapping the <a> tags) */
+      .nav-button {
+        display: inline-block;
+        /* background-color: red; */
+
+        /* we have to make the dropdown menu position relative to this button */
+        position: relative;
+      }
+
+
+
+      /* DROPDOWN MENU BOX 
+        - this will be positioned relative to the main menu button */
+      .dropdown-box {
+        /* This turns off the drop down when not in use, and will appear only when we hover */
+        display: none;
+
+        position: absolute;
+        z-index: 100;
+
+        /* Put some transparent padding on the top of the dropdown box down, so it doesn't overlap over the parent main menu button
+          - we use padding so that we some invisible area that is clickable
+          - we don't use margin because it creates gap between the main button and dropdown menu button, not clickable
+        */
+        /* margin-top: 5px; */
+        padding-top: 5px;
+
+        /* border: solid 1px; */
+      }
+
+
+
+      /* SWITCH ON THE DROPDOWN MENU WHEN HOVERED -
+        This will TURN ON the dropdown when used 
+        when ANY .nav-button is hovered, IF there is a .dropdown-box inside, it will show/appear
+      */
+      .nav-button:hover .dropdown-box {
+        display: block;
+      }
+
+
+
+      /* FOR PROPER DROPDOEN MENU WITH UL LI */
+      ul,
+      ol {
+        padding: 0;
+      }
+
+      h2.ul-version {
+        margin-top: 150px;
+      }
+
+      .arrow-down {
+        position: relative;
+        top: -5px;
+        left: 5px;
+      }
+
+
+
+
+      /* ====================================================
+      STYLING FOR THE LINKS (<a> tags)INSIDE THE MENU BUTTONS 
+        ====================================================*/
+      /* base state styling */
+      .nav-button a {
+        display: inline-block;
+        text-decoration: none;
+        background-color: rgb(124, 252, 0);
+        text-align: center;
+        width: 100px;
+        padding: 11px 25px;
+      }
+
+      /* hover effects on dropdown menu links, only inside of .dropdown-box, then the style of a tags changes */
+      .dropdown-box .nav-button:hover a {
+        background-color: rgb(117, 234, 0);
+        transition-duration: 0.2s;
+      }
